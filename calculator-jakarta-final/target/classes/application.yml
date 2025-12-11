@@ -1,0 +1,32 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:calcdb;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+  # Disable automatic HttpClient auto-configuration to avoid SSL/TLS issues
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.http.client.HttpClientAutoConfiguration
+      - org.springframework.boot.autoconfigure.web.client.RestClientAutoConfiguration
+      - org.springframework.boot.autoconfigure.web.client.RestTemplateAutoConfiguration
+      - org.springframework.boot.autoconfigure.webservices.client.WebServiceTemplateAutoConfiguration
+
+soap:
+  calculator:
+    wsdl-url: http://www.dneonline.com/calculator.asmx?wsdl
+    endpoint: http://www.dneonline.com/calculator.asmx
+
+server:
+  port: 8080
+
+# Logging configuration for SOAP operations
+logging:
+  level:
+    root: INFO
+    com.example.calculator: DEBUG
+    org.springframework.ws: INFO
+    org.apache.http: DEBUG

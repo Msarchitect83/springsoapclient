@@ -1,0 +1,1 @@
+To auto-generate JAXB classes from the WSDL, place calculator.wsdl into src/main/resources/wsdl and enable plugin. Manual Jakarta JAXB classes are included already.

@@ -1,0 +1,17 @@
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\jaxb\AddResponse.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\jaxb\MultiplyResponse.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\CalculatorSoapJakartaApplication.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\config\SoapConfig.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\persistence\CalculationEntity.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\jaxb\ObjectFactory.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\TestConnection.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\jaxb\Divide.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\controller\CalculatorController.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\jaxb\DivideResponse.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\service\CalculatorService.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\soap\CalculatorJakartaClient.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\jaxb\Multiply.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\dto\CalcResponseDto.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\persistence\CalculationRepository.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\jaxb\Add.java
+C:\Projects\calculator-jakarta-final\src\main\java\com\example\calculator\dto\CalcRequestDto.java
